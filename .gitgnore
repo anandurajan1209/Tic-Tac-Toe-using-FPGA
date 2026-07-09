@@ -1,0 +1,71 @@
+# ==========================================================
+# Xilinx Vivado
+# ==========================================================
+
+# Vivado generated project directories
+.cache/
+.hw/
+.ip_user_files/
+.sim/
+.tmp/
+.Xil/
+
+# Vivado logs
+*.log
+*.jou
+*.str
+
+# Backup files
+*.bak
+*.backup
+*.orig
+
+# Temporary files
+*.tmp
+*.temp
+
+# Simulation outputs
+*.wdb
+*.vcd
+*.vpd
+*.fst
+*.saif
+
+# Vivado generated reports
+*.rpt
+
+# Synthesis / Implementation outputs
+*.dcp
+*.ltx
+*.bit
+*.bin
+*.mmi
+
+# WebTalk
+webtalk*
+usage_statistics_webtalk.*
+
+# Generated IP
+*.gen
+
+# SDK / Vitis
+.sdk/
+.vitis/
+*.xsa
+
+# HLS
+solution*/
+.syn/
+.impl/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python (if used for scripts)
+__pycache__/
+*.pyc
